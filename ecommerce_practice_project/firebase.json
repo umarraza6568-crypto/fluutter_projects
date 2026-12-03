@@ -1,0 +1,41 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ecom-practice-fp1",
+          "appId": "1:823247519290:android:c11f2402607bc77739bf03",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "ecom-practice-fp1",
+          "appId": "1:823247519290:ios:f74c4bada1d6e9ba39bf03",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "ecom-practice-fp1",
+          "appId": "1:823247519290:ios:f74c4bada1d6e9ba39bf03",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ecom-practice-fp1",
+          "configurations": {
+            "android": "1:823247519290:android:c11f2402607bc77739bf03",
+            "ios": "1:823247519290:ios:f74c4bada1d6e9ba39bf03",
+            "macos": "1:823247519290:ios:f74c4bada1d6e9ba39bf03",
+            "web": "1:823247519290:web:01f039bce1b6e2c939bf03",
+            "windows": "1:823247519290:web:29aad3c294848f3839bf03"
+          }
+        }
+      }
+    }
+  }
+}

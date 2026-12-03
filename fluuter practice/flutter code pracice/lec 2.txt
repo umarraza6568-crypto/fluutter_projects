@@ -1,0 +1,82 @@
+
+void main() {
+ String name = "ali ahmad umar";
+ String lname = "i am  a founder of flutter" ;
+  print(name);
+  
+  // some string methods
+  print(name.length);// check the the length of the line also include spaces
+  print(name.isEmpty);// check wether the string is empty or not
+  print(name.contains("umar"));// check wether the element is present or not in the string
+  print(name.replaceAll(name,lname));// replace the values but does not chnage ethe existing value 
+ print(name.split("ahmad"));
+  print(name.toUpperCase());
+  
+  
+}
+
+
+import 'dart:io';
+
+void main() {
+  stdout.write("Enter your marks: "); 
+  
+  // Added '!' to fix the null safety error
+  int marks = int.parse(stdin.readLineSync()!); 
+  
+  print("Your marks are : $marks.");
+  
+  if (marks >= 30) {
+      print("i am  passed ");
+  } else {
+     print("i have failed ");
+  }
+}
+
+
+import 'dart:io';
+void main() {
+   List<int> numbers = [10,20,30,40,50];
+   print(numbers.first);
+   print(numbers.last);
+   numbers.add(60);
+   print(numbers);
+   numbers.addAll([80,90]);
+   print(numbers);
+   numbers.remove(60);
+   print(numbers);
+   numbers.removeAt(6);
+   print(numbers);
+   numbers.removeLast();
+   print(numbers);
+   numbers.removeRange(1,3);
+   print(numbers);
+   
+  // stdout.write("hi this is my age");
+  // int age = int.parse(stdin.readLineSync()!);
+  // print(age);
+   
+   //List<int> a = [];
+   //for(int i =0 ; i<5; i++)
+  // {
+  //      a.add( int.parse(stdin.readLineSync()!));
+  // }
+  // print(a);
+   
+}
+
+void main()
+{
+  List<int> age = [23,24,56];
+  List<int> Price =[50,100,250,100,56];
+  List<String> fruits = ["apple","bannana","cherry","kiwi","peach"];
+  
+  for(int i=0; i<=fruits.length; i++)
+  {
+      print("the fruits is : ${fruits[i]} and this is the price : ${Price[i]}");
+  }
+  
+    
+
+   
+}

@@ -1,0 +1,37 @@
+main()
+{
+  print("Hello world");
+  String name = "Umar";// use to store charachters 
+  int marks = 990; // use to store integer value
+  print("My name is : $name");// string interpolation use to insert variable or    expexpression directly into string
+  double result = 1000.8;
+  print("My Marks are : $marks And My Result is : $result");
+  
+  print("adding result and marks ${marks + result}");// expreession interpolation used to evaluate expressions inside a string into 
+  
+  
+  
+  var city = "karachi";// var is use to declare variables it can guess the data types but once the datatype is declare you can change the value but not the data type
+  print(city);
+  city ="lahore";
+  print(city);
+  
+  final  height = 100;// this can only store at once and can not be changed since then 
+  print(height);
+  const val = 0;// the value must be harcoded before running
+  print(val);
+  dynamic v = "hello";// this an open box were values can change data type and value can be changed after declaration
+  print(v);
+  v= 100;
+  print(v);
+  
+  // Some Buit In Functions Practice In Dart
+  
+  print(marks.isEven);// checks wether the number is even or not 
+  print(marks.isOdd);// checks wether the number is odd or not 
+  print(marks.isFinite);// checks wether the number has limit or not
+  print(marks.isNaN);// checks wether the value is number or not 
+   
+  
+  
+}
